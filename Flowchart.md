@@ -1,0 +1,1 @@
+![vehicle-thermo flowchart](https://wirmyw.am.files.1drv.com/y4mfvV6wdJY75Rjbneajs2kFczQvIKQH_R4ilupfo3tLmyjqIv2RH-kv_qh2CuOcVUkRhkroF-JKvZ10eUIWMJ6hoCDpgztJf8p3kESpSWt1E6HROyp3hPyyHdbCJSNKmYTWUd6fAmVrCryGmbyzr1q39H8jYhqkc2PqEIRbYJVOhBSINv6ziqCxIn0l5ZWd_LL4Fgo0aZGuW3kmg7KQZVH5g?width=164&height=464&cropmode=none)
